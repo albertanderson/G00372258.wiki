@@ -1,0 +1,2 @@
+When you click into your favourite character button you will see a slider menu option you can then click on a name of the character you like the best and press save.
+Once u press the back button to the menu and refresh the page you will see the character you picked.
